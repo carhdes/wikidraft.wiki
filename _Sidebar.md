@@ -1,4 +1,4 @@
 # I&T Pages
-*  Alliance and Vendors
-* Brillant @ the Basics
+*  Alliance and ...
+* Brillant @ ...
 * Etc
