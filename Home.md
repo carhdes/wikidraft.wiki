@@ -1,5 +1,5 @@
-> > > # Sample Wiki Homepage
+# Sample Wiki Homepage
 
-> > > ## Welcome to the INET I&T Wiki!
+>  ## Welcome to the INET I&T Wiki!
 
 xxxxxx
